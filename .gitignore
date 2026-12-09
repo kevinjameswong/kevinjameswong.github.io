@@ -1,0 +1,20 @@
+_site.yml
+.DS_Store
+.httr-oauth
+.RData
+.RDataTmp*
+.Renviron
+.Rhistory
+.Rproj.user
+.Rproj.user/
+.Ruserdata
+*.Rmd
+*.Rproj
+**/*_files/figure-html/
+/_archive/
+/_private/
+/_site/
+/rmd/
+/rsconnect/
+/stat 432/
+
